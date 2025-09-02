@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Onam</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: radial-gradient(circle, #fff8dc, #ffdead);
+      flex-direction: column;
+    }
+
+    h1 {
+      font-family: 'Verdana', sans-serif;
+      font-size: 3rem;
+      color: #b22222;
+      text-shadow: 2px 2px 5px #ffa07a;
+      margin-bottom: 20px;
+    }
+
+    svg {
+      width: 500px;
+      height: 500px;
+    }
+
+    circle {
+      stroke-width: 4;
+      stroke: #fff;
+    }
+  </style>
+</head>
+<body>
+  <h1>🌸 Happy Onam 🌸</h1>
+
+  <svg viewBox="0 0 500 500">
+    <!-- Outer Circle Layers -->
+    <circle cx="250" cy="250" r="240" fill="orange" />
+    <circle cx="250" cy="250" r="200" fill="gold" />
+    <circle cx="250" cy="250" r="160" fill="green" />
+    <circle cx="250" cy="250" r="120" fill="red" />
+    <circle cx="250" cy="250" r="80" fill="yellow" />
+    <circle cx="250" cy="250" r="40" fill="white" />
+
+    <!-- Petal Design -->
+    <g fill="pink">
+      <ellipse cx="250" cy="90" rx="30" ry="60" />
+      <ellipse cx="250" cy="410" rx="30" ry="60" />
+      <ellipse cx="90" cy="250" rx="60" ry="30" />
+      <ellipse cx="410" cy="250" rx="60" ry="30" />
+    </g>
+
+    <g fill="violet" opacity="0.8">
+      <ellipse cx="140" cy="140" rx="40" ry="20" transform="rotate(-45 140 140)" />
+      <ellipse cx="360" cy="140" rx="40" ry="20" transform="rotate(45 360 140)" />
+      <ellipse cx="140" cy="360" rx="40" ry="20" transform="rotate(45 140 360)" />
+      <ellipse cx="360" cy="360" rx="40" ry="20" transform="rotate(-45 360 360)" />
+    </g>
+
+    <!-- Small Circle Decorations -->
+    <g fill="white">
+      <circle cx="250" cy="30" r="10"/>
+      <circle cx="250" cy="470" r="10"/>
+      <circle cx="30" cy="250" r="10"/>
+      <circle cx="470" cy="250" r="10"/>
+    </g>
+  </svg>
+</body>
+</html>
